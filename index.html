@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Silvadur – Bed 2 | Lucky Textile Mills</title>
+  <meta name="theme-color" content="#1c2566">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <!-- Optional: save the logo from https://luckytextilemills.biz/assets/images/logo.webp as assets/logo.webp -->
+    <img class="logo" src="assets/logo.webp" alt="Lucky Textile Mills Limited"
+         onerror="if(!this.dataset.t){this.dataset.t=1;this.src='https://luckytextilemills.biz/assets/images/logo.webp'}else{this.replaceWith(Object.assign(document.createElement('span'),{className:'logo-text',textContent:'LUCKY Textile Mills Limited'}))}">
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>SILVADUR<sup>™</sup></h1>
+      <div class="badge"><span class="badge-n">2</span> Available at <strong>Bed 2</strong></div>
+    </section>
+
+    <section class="map-card">
+      <div class="stage" id="stage">
+        <div class="inner" id="inner">
+          <div class="scene" id="sceneA">
+            <img data-map="booth-1-3" alt="Booth entrance and beds 1 to 3, highlighting bed 2" draggable="false" decoding="async">
+            <svg viewBox="0 0 1600 1199" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <radialGradient id="glow"><stop offset="0" stop-color="#ffd54a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd54a" stop-opacity="0"/></radialGradient>
+                <mask id="spot"><rect width="1600" height="1199" fill="#fff"/>
+                  <ellipse cx="725" cy="675" rx="240" ry="190" fill="#000"/></mask>
+              </defs>
+              <rect id="dimA" class="dim" width="1600" height="1199" fill="#0b1236" mask="url(#spot)"/>
+              <ellipse id="glow2" class="glow" cx="725" cy="675" rx="270" ry="215" fill="url(#glow)"/>
+              <path class="routeBase" id="baseA" fill="none"/><path class="route" id="routeA" fill="none"/><path class="flow" id="flowA" fill="none"/><path class="routeBase" id="baseE" fill="none"/><path class="route" id="routeE" fill="none"/><path class="flow" id="flowE" fill="none"/>
+              <g id="startA" class="pt"><g class="sc">
+                <circle class="sp" r="14"/><circle r="10" class="dotNavy"/>
+                <rect x="-62" y="-66" width="124" height="36" rx="18" class="tag"/><text y="-42" text-anchor="middle">Entrance</text>
+              </g></g>
+              <g id="walkerA" class="walker"><g class="sc"><circle r="16" fill="#fff"/><circle r="9" fill="#d9232d"/></g></g>
+              <g id="dest2" class="dest"><g class="sc">
+                <ellipse class="ring r1" rx="46" ry="22"/><ellipse class="ring r2" rx="46" ry="22"/><ellipse class="ring r3" rx="46" ry="22"/>
+                <g transform="scale(1.3)"><g class="bounce">
+                  <path d="M0 0C-10-18-32-32-32-58a32 32 0 1 1 64 0C32-32 10-18 0 0Z" fill="#a3141b" stroke="#fff" stroke-width="4"/>
+                  <text y="-47" text-anchor="middle" class="pinNum">2</text></g></g></g></g>
+              
+            </svg>
+          </div>
+        </div>
+        <div class="loading" id="loading"><div class="spin"></div><span>Loading map…</span></div>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="actions">
+        <button id="replay" type="button">↻ Replay directions</button>
+        <button id="zoomBtn" type="button">⤢ Full view</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>© Lucky Textile Mills Limited</footer>
+  <script src="script.js"></script>
+</body>
+</html>
